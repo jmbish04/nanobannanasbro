@@ -57,7 +57,7 @@ A production-ready React + TypeScript application for delightful image generatio
 1. **Clone and install dependencies**:
    ```bash
    git clone <repository-url>
-   cd nano-banana-image-editor
+   cd NanoBananaEditor
    npm install
    ```
 
